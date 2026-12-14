@@ -1,3 +1,14 @@
+## Live Application
+
+[Launch DeliveryIQ](https://deliveryiq-food-prediction.streamlit.app)
+
+## Project Highlights
+
+- Validation MAE: 3.09 minutes
+- Error reduction: 59.51%
+- Best model: Tuned CatBoost Regressor
+- Deployment: Streamlit Community Cloud
+
 # DeliveryIQ — Food Delivery Time Prediction
 
 An end-to-end machine learning project that estimates food delivery times from order, restaurant, courier, location and weather information. The application uses a tuned CatBoost regressor and a Streamlit dashboard.
